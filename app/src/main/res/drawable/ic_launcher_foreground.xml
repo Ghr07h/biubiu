@@ -1,0 +1,29 @@
+<?xml version="1.0" encoding="utf-8"?>
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    android:width="108dp"
+    android:height="108dp"
+    android:viewportWidth="108"
+    android:viewportHeight="108">
+    <!-- Crosshair circle -->
+    <path
+        android:fillColor="#00000000"
+        android:strokeColor="#FF6B35"
+        android:strokeWidth="2"
+        android:pathData="M54,30 A24,24 0 1,1 53.99,30" />
+    <!-- Crosshair horizontal line -->
+    <path
+        android:fillColor="#00000000"
+        android:strokeColor="#FF6B35"
+        android:strokeWidth="2"
+        android:pathData="M30,54 L78,54" />
+    <!-- Crosshair vertical line -->
+    <path
+        android:fillColor="#00000000"
+        android:strokeColor="#FF6B35"
+        android:strokeWidth="2"
+        android:pathData="M54,30 L54,78" />
+    <!-- Center dot -->
+    <path
+        android:fillColor="#FF6B35"
+        android:pathData="M54,51 A3,3 0 1,1 53.99,51 Z" />
+</vector>
